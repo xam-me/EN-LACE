@@ -10,6 +10,9 @@ button,a { font-family:inherit; }
 .brand { display:flex; align-items:center; gap:.6rem; color:#fff; text-decoration:none; font-weight:800; }
 .brand img { background:#fff; border-radius:9px; padding:2px; }
 .brand b { color:var(--blue2); }
+.left { display:flex; align-items:center; gap:.9rem; }
+.credit { font-size:.8rem; color:#cfe0ff; padding-left:.9rem; border-left:1px solid rgba(180,204,228,.5); line-height:1.2; }
+.credit b { color:#fff; }
 .top nav { display:flex; gap:.5rem; }
 .top button, .tools button, .ghost { min-height:40px; padding:.3rem 1rem; border-radius:999px; border:1px solid rgba(180,204,228,.5); background:rgba(6,24,47,.7); color:#fff; font-weight:700; font-size:.9rem; cursor:pointer; backdrop-filter:blur(6px); }
 .top button[aria-pressed="true"] { background:var(--blue); border-color:var(--blue); }
@@ -62,6 +65,7 @@ button:focus-visible, a:focus-visible { outline:3px solid var(--orange); outline
 body.no3d #story { display:none; } body.no3d .fallback { display:block; }
 
 @media (max-width:820px) {
+  .credit { display:none; }
   .copy { bottom:11vh; } .copy h1 { font-size:clamp(2rem,10vw,3rem); }
   .detail { bottom:5vh; right:16px; } .detail h2 { font-size:2.2rem; }
   .rail { display:none; } .tools { bottom:auto; top:64px; }
