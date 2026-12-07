@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoBusiness AI · Entrada al proyecto</title>
+  <meta name="description" content="Entrada 3D a todo el proyecto EcoBusiness AI: software, tríptico, banner, credencial, diapositivas y documentación.">
+  <meta name="theme-color" content="#0B2A52">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/hub.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#"><img src="img/logo.png" alt="" width="34" height="34"><span>EcoBusiness <b>AI</b></span></a>
+    <nav><button type="button" id="b-index">Índice</button><button type="button" id="b-sound" aria-pressed="false">Sonido</button></nav>
+  </header>
+
+  <main id="story">
+    <div class="stage">
+      <canvas id="c" role="img" aria-label="Pozo 3D de pantallas con las seis piezas del proyecto"></canvas>
+      <div class="copy" id="copy"><p class="kicker" id="k"></p><h1 id="h"></h1><p id="p"></p></div>
+      <div class="now" id="now"><small>Mostrando</small><b id="now-t"></b></div>
+      <div class="hint" id="hint">Baja para descender<i></i></div>
+      <ul class="rail" id="rail" aria-label="Piezas del proyecto"></ul>
+      <section class="detail" id="detail" hidden>
+        <p class="kicker" id="d-k"></p><h2 id="d-t"></h2><p id="d-p"></p>
+        <div class="acts"><a class="btn" id="d-go" target="_blank" rel="noopener"></a><button type="button" class="ghost" id="d-up">Volver arriba ↑</button></div>
+        <p class="small">Arrastra el objeto para girarlo · ← → cambian de pieza</p>
+      </section>
+      <div class="tools" id="tools" hidden>
+        <button type="button" id="z-in" aria-label="Acercar">+</button><button type="button" id="z-out" aria-label="Alejar">−</button><button type="button" id="z-home">Centrar</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="index" id="index" hidden role="dialog" aria-label="Índice del proyecto">
+    <button type="button" class="x" id="i-close" aria-label="Cerrar">✕</button>
+    <ol id="i-list"></ol>
+  </div>
+
+  <ul class="fallback" id="fallback"></ul>
+  <script src="js/vendor/three.min.js"></script>
+  <script src="js/hub.js"></script>
+</body>
+</html>
