@@ -16,7 +16,7 @@
     { id: 'triptico', tag: 'Tríptico', title: 'Tríptico', sub: 'El proyecto en tres paneles', desc: 'El resumen del proyecto en formato tríptico, diseñado en Canva.', go: 'Ver el tríptico ↗', url: 'https://canva.link/3jafqvh9ra42j4u', c1: '#E8801A', c2: '#A84F00' },
     { id: 'banner', tag: 'Banner', title: 'Banner', sub: 'La imagen del proyecto', desc: 'El banner con la identidad de EcoBusiness AI, diseñado en Canva.', go: 'Ver el banner ↗', url: 'https://canva.link/slgiz7ugi19zl7l', c1: '#1F6FE0', c2: '#06182f' },
     { id: 'credencial', tag: 'Credencial', title: 'Credencial', sub: 'La identificación del proyecto', desc: 'La credencial del proyecto, diseñada en Canva.', go: 'Ver la credencial ↗', url: 'https://canva.link/ffg27578kf7ai25', c1: '#0B2A52', c2: '#0050C5' },
-    { id: 'diapositivas', tag: 'Diapositivas', title: 'Diapositivas', sub: 'La presentación del proyecto', desc: 'La presentación para exponer el proyecto, diseñada en Canva.', go: 'Ver las diapositivas ↗', url: 'https://canva.link/atytydf73e2td1n', c1: '#E8801A', c2: '#0050C5' },
+    { id: 'diapositivas', tag: 'Diapositivas', title: 'Diapositivas', sub: 'La presentación del proyecto', desc: 'La presentación para exponer el proyecto, diseñada en Canva.', go: 'Ver las diapositivas ↗', url: 'https://canva.link/w7lkva8io3rj8kv', c1: '#E8801A', c2: '#0050C5' },
     { id: 'docs', tag: 'Documentación', title: 'Documentación', sub: 'El informe completo', desc: 'Documento académico completo del proyecto EcoBusiness AI en formato PDF.', go: 'Descargar el documento ↓', url: 'docs/PROYECTO-75-DOCUMENTO.pdf', download: true, c1: '#0050C5', c2: '#E8801A' },
   ];
   const COLORES = { azul: '#0050C5', claro: '#B4CCE4', marino: '#0B2A52', naranja: '#E8801A', blanco: '#F5F9FF' };
